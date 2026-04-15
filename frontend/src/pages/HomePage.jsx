@@ -9,7 +9,7 @@ const HomePage = () => {
                     {/* left div */}
                     <div >
                         <h1 className='text-white text-3xl sm:text-4xl lg:text-5xl  font-extrabold' >
-                            <span className='text-emerald-500' >Validify</span> —  Verify Internship certificate Instantly
+                            <span className='text-emerald-500' >Upstare-Research</span> —  Verify Internship certificate Instantly
                         </h1>
                         <p className="mt-4 text-white text-lg">
                             Validate certificates issued by colleges and companies. Enter a certificate ID to verify authenticity, or upload certificates to make them verifiable.
@@ -59,7 +59,7 @@ const HomePage = () => {
                     {/* Footer */}
                     <footer className=" border-t border-emerald-500 px-3 py-4 mt-4">
                         <div className="max-w-6xl mx-auto  text-sm text-gray-600">
-                            © {new Date().getFullYear()} Validify — Certificate Verification System. Built by <span className='text-emerald-500' >Ashok Yadav</span>.
+                            © {new Date().getFullYear()} Upstare Research — Certificate Verification System. Built by <span className='text-emerald-500' >Upstare Research</span>.
                         </div>
                     </footer>
                 </section>

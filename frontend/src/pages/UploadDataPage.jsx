@@ -206,7 +206,7 @@ const UploadDataPage = () => {
         {/* Footer */}
         <footer className=" border-t border-emerald-500 px-3 py-4 mt-4">
           <div className="max-w-6xl mx-auto  text-sm text-gray-600">
-            © {new Date().getFullYear()} Validify — Certificate Verification System. Built by <span className='text-emerald-500' >Ashok Yadav</span>.
+            © {new Date().getFullYear()} Upstare Research — Certificate Verification System. Built by <span className='text-emerald-500' >Upstare Research</span>.
           </div>
         </footer>
       </section>

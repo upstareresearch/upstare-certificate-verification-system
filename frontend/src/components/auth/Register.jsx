@@ -1,4 +1,4 @@
-import logo from '../../images/logos.svg';
+import logo from '../../images/hd-logo.png';
 import background from '../../images/bg-min.jpg';
 import { useForm } from 'react-hook-form';
 import { useState } from 'react';
@@ -43,16 +43,16 @@ const Register = ({ setToggle }) => {
 
   return (
     <>
-      <section className='min-h-screen w-full relative flex items-center justify-center bg-gray-50 '>
-        <img className='h-full w-full object-cover absolute inset-0' src={background} alt="background image" />
+      <section className='min-h-screen w-full relative flex items-center justify-center bg-black text-white '>
+        {/* <img className='h-full w-full object-cover absolute inset-0' src={background} alt="background image" /> */}
         <div className='rounded-lg relative shadow-6xl shadow-black z-10 backdrop-blur-3xl border border-slate-500 rounded-lg p-5 mb-20' >
-          <h3 className='text-2xl font-bold md-1 text-black' >Create an account</h3>
+          <h3 className='text-2xl font-bold md-1 text-white' >Create an account</h3>
           <p className=' text-sm text-gray-500 mb-6 '>
             Already have an account?{" "}
             <button
               onClick={() => setToggle((prev) => !prev)}
               type='button'
-              className='text-gary-600 font-semibold underline hover:scale-[1.1] transition'
+              className='text-white font-semibold underline hover:scale-[1.1] transition'
             >
               Login
             </button>
@@ -61,19 +61,19 @@ const Register = ({ setToggle }) => {
           {/* form */}
           <form
             onSubmit={handleSubmit(onSubmit)}
-            className='space-y-1 flex flex-col gap-3 px-7  '>
+            className='space-y-1 flex flex-col gap-3 px-7 text-white '>
 
             {/* Full name */}
             <label className='text-sm font-bold text-[#07988E]' >Full Name</label>
             <div className='flex gap-5' >
-              <h1 className="text-xl text-black " ><i className="ri-user-fill"></i></h1>
+              <h1 className="text-xl text-white " ><i className="ri-user-fill"></i></h1>
               <input
                 {...register("fullName", {
                   required: "Full Name is required",
                   minLength: { value: 3, message: "At least 3 charater" }
                 })}
                 className={`w-full border rounded-lg p-2 pl-2  focus:outline-none focus:ring-4 focus:ring-[#07988E] ${errors.fullName ? "border-[#07988E]" : "border-black"}`}
-                type="text" placeholder='Ashok Yadav' />
+                type="text" placeholder='Enter your name' />
             </div>
             {errors.fullName && (
               <p className='text-red-500 mt-1' >{errors.fullName.message}</p>
@@ -82,14 +82,14 @@ const Register = ({ setToggle }) => {
             {/* username */}
             <label className='text-sm text-[#07988E] font-bold' >username</label>
             <div className='flex gap-5' >
-              <h1 className="text-xl text-black " ><i className="ri-user-fill"></i></h1>
+              <h1 className="text-xl text-white " ><i className="ri-user-fill"></i></h1>
               <input
                 {...register("username", {
                   required: "User Name is required",
                   minLength: { value: 3, message: "At least 3 charater" }
                 })}
                 className={`w-full border rounded-lg p-2 pl-2 focus:outline-none focus:ring-4 focus:ring-[#07988E] ${errors.username ? "border-[#07988E]" : "border-black"}`}
-                type="text" placeholder='ashokyadav' />
+                type="text" placeholder='Enter username' />
             </div>
             {errors.username && (
               <p className='text-red-500 mt-1' >{errors.username.message}</p>
@@ -102,14 +102,14 @@ const Register = ({ setToggle }) => {
                 {/* email */}
                 <label className='text-sm text-[#07988E] font-bold ' >Email</label>
                 <div className='flex gap-2 pt-2' >
-                  <h1 className="text-xl text-black " ><i className="ri-mail-fill"></i></h1>
+                  <h1 className="text-xl text-white " ><i className="ri-mail-fill"></i></h1>
                   <input
                     {...register("email", {
                       required: "Email is required",
                       pattern: { value: /\S+@\S+\.\S+/, message: "Invalid email" }
                     })}
                     className={`w-full border rounded-lg p-2 pl-2 px-1 focus:outline-none focus:ring-4 focus:ring-[#07988E] ${errors.email ? "border-[#07988E]" : "border-black"}`}
-                    type="email" placeholder='ashokyadavrtp200@gmail.com' />
+                    type="email" placeholder='Enter email' />
                 </div>
                 {errors.email && (
                   <p className='text-red-500 mt-1' >{errors.email.message}</p>
@@ -120,14 +120,14 @@ const Register = ({ setToggle }) => {
               <div>
                 <label className='text-sm text-[#07988E] font-bold ' >Mobile</label>
                 <div className='flex gap-2 pt-2' >
-                  <h1 className="text-xl text-black " ><i className="ri-cellphone-fill"></i></h1>
+                  <h1 className="text-xl text-white " ><i className="ri-cellphone-fill"></i></h1>
                   <input
                     {...register("mobile", {
                       required: "Mobile number is required",
                       pattern: { value: /^[0-9]{10}$/, message: "10 digits is required" }
                     })}
                     className={`w-full border rounded-lg p-2 pl-2 px-1 focus:outline-none focus:ring-4 focus:ring-[#07988E] ${errors.mobile ? "border-[#07988E]" : "border-black"}`}
-                    type="tel" placeholder='2334234354' />
+                    type="tel" placeholder='Enter number' />
                 </div>
                 {errors.mobile && (
                   <p className='text-red-500 mt-1' >{errors.mobile.message}</p>
@@ -138,7 +138,7 @@ const Register = ({ setToggle }) => {
             {/* password */}
             <label className='text-sm text-[#07988E] font-bold' >Password</label>
             <div className='flex gap-5' >
-              <h1 className="text-xl text-black " ><i className="ri-lock-fill"></i></h1>
+              <h1 className="text-xl text-white " ><i className="ri-lock-fill"></i></h1>
               <input
                 type={showPassword ? "text" : "password"}
                 {...register("password", {

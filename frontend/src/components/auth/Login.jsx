@@ -1,4 +1,4 @@
-import logo from '../../images/logos.svg';
+import logo from '../../images/hd-logo.png';
 import background from '../../images/bg-min.jpg';
 import { useForm } from 'react-hook-form';
 import { useState } from 'react';
@@ -43,24 +43,24 @@ const Login = ({ setToggle }) => {
 
   return (
     <>
-      <section className='min-h-screen w-full relative flex items-center justify-center bg-gray-50 '>
+      <section className='min-h-screen w-full relative flex items-center justify-center bg-black   '>
 
         {/* background image */}
-        <img className='h-screen w-screen object-cover absolute inset-0' src={background} alt="background image" />
+        {/* <img className='h-screen w-screen object-cover absolute inset-0' src={background} alt="background image" /> */}
 
         {/* logo */}
         <div className='absolute top-0 md:flex hidden z-10 '>
-          <img className='h-[80px] backdrop-blur-xl ' src={logo} alt="Validify-Logo" />
+          <img className='h-[70px] backdrop-blur-xl ' src={logo} alt="Validify-Logo" />
         </div>
 
         <div className='rounded-lg relative shadow-6xl shadow-black z-10 backdrop-blur-3xl border border-slate-500 rounded-lg p-5 mb-20' >
-          <h3 className='text-2xl font-bold md-1 text-black' >Create an account</h3>
+          <h3 className='text-2xl font-bold md-1 text-white' >Create an account</h3>
           <p className=' text-sm text-gray-500 mb-6 '>
             Already have an account?{" "}
             <button
               onClick={() => setToggle((perv) => !perv)}
               type='button'
-              className='text-gary-600 font-semibold underline hover:scale-[1.1] transition'
+              className='text-white font-semibold underline hover:scale-[1.1] transition'
             >
               Register
             </button>
@@ -68,12 +68,12 @@ const Login = ({ setToggle }) => {
 
           {/* form */}
           <form onSubmit={handleSubmit(onSubmit)}
-            className='space-y-1 flex flex-col gap-3 px-7  '>
+            className='space-y-1 flex flex-col gap-3 px-7 text-white '>
 
             {/* email */}
             <label className='text-sm text-[#07988E] font-bold ' >Email</label>
-            <div className='flex gap-2 pt-2' >
-              <h1 className="text-xl text-black " ><i className="ri-mail-fill"></i></h1>
+            <div className='flex gap-2 pt-2 text-white' >
+              <h1 className="text-xl text-white " ><i className="ri-mail-fill"></i></h1>
               <input
                 {...register("email", {
                   required: "Email is required",
@@ -89,7 +89,7 @@ const Login = ({ setToggle }) => {
             {/* password */}
             <label className='text-sm text-[#07988E] font-bold' >Password</label>
             <div className='flex gap-5' >
-              <h1 className="text-xl text-black " ><i className="ri-lock-fill"></i></h1>
+              <h1 className="text-xl text-white " ><i className="ri-lock-fill"></i></h1>
               <input
                 type={showPassword ? "text" : "password"}
                 {...register("password", {
